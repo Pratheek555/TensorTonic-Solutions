@@ -7,9 +7,8 @@ __global__ void outer_product_kernel(const float* a, const float* b, float* C, i
 
     if(row < M && col < N){
         
-        for(int i  = 0; i < M; i++){
+        
             C[row * N + col]= a[row] * b[col];
-        }
         
     }
 }
